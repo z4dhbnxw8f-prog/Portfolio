@@ -1,7 +1,7 @@
 import { sites } from '@openai/sites-vite-plugin';
 import tailwindcss from '@tailwindcss/postcss';
 import vinext from 'vinext';
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
 import hostingConfig from './.openai/hosting.json';
 
 const SITE_CREATOR_PLACEHOLDER_DATABASE_ID =
@@ -51,6 +51,27 @@ export default defineConfig(async () => {
       : undefined,
     plugins: [
       vinext(),
+      {
+        name: 'fix-vinext-dev-browser-defines',
+        apply: 'serve',
+        enforce: 'pre',
+        transform(code, id) {
+          if (this.environment.config.consumer !== 'client') return;
+          if (!id.includes('/vinext/') && !id.includes('/node_modules/.vite/')) return;
+          if (!code.includes('process.env.')) return;
+          // Use Vinext's resolved browser constants instead of relying on
+          // Vite's global process injection during client-side navigation.
+          const defines = this.environment.config.define ?? {};
+          let changed = false;
+          const transformed = code.replace(/\bprocess\.env\.[A-Za-z_$][\w$]*/g, (key) => {
+            if (!Object.hasOwn(defines, key)) return key;
+            changed = true;
+            const value = defines[key];
+            return `(${typeof value === 'string' ? value : JSON.stringify(value) ?? 'undefined'})`;
+          });
+          if (changed) return { code: transformed, map: null };
+        },
+      } satisfies Plugin,
       sites(),
       cloudflare({
         viteEnvironment: { name: 'rsc', childEnvironments: ['ssr'] },

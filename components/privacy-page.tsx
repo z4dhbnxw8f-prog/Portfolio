@@ -4,7 +4,6 @@ import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { Download } from 'lucide-react';
-import { PortfolioModesButton } from '@/components/portfolio-modes';
 import { ThemeToggle } from '@/components/scrapbook-extras';
 import { FullscreenMenu } from '@/components/fullscreen-menu';
 
@@ -27,7 +26,7 @@ const privacyCopy = {
 export function PrivacyPage({ language }: { language: Language }) {
   const router = useRouter();
   const copy = privacyCopy[language];
-  const cvHref = language === 'de' ? '/Yasser-Akanni-CV-German.pdf' : '/Yasser-Akanni-CV-English.pdf';
+  const cvHref = language === 'de' ? '/Yasser-Akanni-Lebenslauf-Deutsch.pdf' : '/Yasser-Akanni-CV-English.pdf';
   useEffect(() => {
     document.title = `${copy.title} | Yasser Akanni`;
     document.documentElement.lang = language;
@@ -39,7 +38,7 @@ export function PrivacyPage({ language }: { language: Language }) {
       <a className="wordmark" href={`/?lang=${language}`} aria-label={language === 'de' ? 'Zur Startseite' : 'Back to home'}><span>YA</span><span className="wordmark-name">Yasser Akanni</span></a>
       <FullscreenMenu language={language} homeUrl={`/?lang=${language}`} onLanguageChange={changeLanguage} />
       <div className="header-tools">
-        <PortfolioModesButton language={language} /><ThemeToggle language={language} />
+        <ThemeToggle language={language} />
         <Link className="header-cv" href={cvHref} download><Download size={14} /> {copy.cv}</Link>
         <fieldset className="language-switcher"><legend className="sr-only">{copy.language}</legend><button type="button" aria-pressed={language === 'de'} onClick={() => changeLanguage('de')}>DE</button><span aria-hidden="true">/</span><button type="button" aria-pressed={language === 'en'} onClick={() => changeLanguage('en')}>EN</button></fieldset>
       </div>

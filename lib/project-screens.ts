@@ -1,14 +1,13 @@
 export const projectScreens = {
-  penee: [
-    { src: '/projects/screens/penee-dashboard-laptop.png', alt: { en: 'Penee dashboard shown on a laptop', de: 'Penee-Dashboard auf einem Laptop' } },
-    { src: '/projects/screens/penee-transactions-laptop.png', alt: { en: 'Penee transactions shown on a laptop', de: 'Penee-Kontoauszuege auf einem Laptop' } },
-  ],
-  itemvault: [
-    { src: '/projects/screens/itemvault-features-laptop.png', alt: { en: 'ItemVault features shown on a laptop', de: 'ItemVault-Funktionen auf einem Laptop' } },
-    { src: '/projects/screens/itemvault-inventory-laptop.png', alt: { en: 'ItemVault inventory shown on a laptop', de: 'ItemVault-Inventar auf einem Laptop' } },
+  'penee': [
+    { src: '/projects/penee-overview.webp', alt: { en: 'Penee overview dashboard shown on a laptop', de: 'Penee-Übersichtsseite auf einem Laptop' } },
+    { src: '/projects/penee-exchange-rates.webp', alt: { en: 'Penee live exchange rates shown on a laptop', de: 'Penee mit Live-Wechselkursen auf einem Laptop' } },
+    { src: '/projects/penee-statements.webp', alt: { en: 'Penee statements shown on a laptop', de: 'Penee-Kontoauszüge auf einem Laptop' } },
   ],
   'cosmic-styles': [
-    { src: '/projects/screens/cosmic-current.png', alt: { en: 'Current Cosmic Styles LLC homepage', de: 'Aktuelle Startseite von Cosmic Styles LLC' } },
+    { src: '/projects/cosmic-styles-home.webp', alt: { en: 'Cosmic Styles LLC homepage shown on a laptop', de: 'Startseite von Cosmic Styles LLC auf einem Laptop' } },
+    { src: '/projects/cosmic-styles-services.webp', alt: { en: 'Cosmic Styles LLC services and prices shown on a laptop', de: 'Leistungen und Preise von Cosmic Styles LLC auf einem Laptop' } },
+    { src: '/projects/cosmic-styles-booking.webp', alt: { en: 'Cosmic Styles LLC booking form shown on a laptop', de: 'Buchungsformular von Cosmic Styles LLC auf einem Laptop' } },
   ],
   salesbook: [
     { src: '/projects/screens/salesbook-dashboard-redacted.png', alt: { en: 'Salesbook dashboard', de: 'Salesbook-Dashboard' } },

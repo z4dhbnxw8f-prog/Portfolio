@@ -11,7 +11,7 @@ export function SiteFooter() {
   const language = useSearchParams().get('lang') === 'de' ? 'de' : 'en';
   const isEnglish = language === 'en';
   useEffect(() => { document.documentElement.lang = language; }, [language]);
-  const cvHref = isEnglish ? '/Yasser-Akanni-CV-English.pdf' : '/Yasser-Akanni-CV-German.pdf';
+  const cvHref = isEnglish ? '/Yasser-Akanni-CV-English.pdf' : '/Yasser-Akanni-Lebenslauf-Deutsch.pdf';
 
   return (
     <footer>

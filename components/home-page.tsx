@@ -20,7 +20,6 @@ import {
   Wrench,
 } from 'lucide-react';
 
-import { PortfolioModesButton } from '@/components/portfolio-modes';
 import { FullscreenMenu } from '@/components/fullscreen-menu';
 import { useCinematic } from '@/components/motion/use-cinematic';
 import { ContactForm } from '@/components/contact-form';
@@ -55,8 +54,29 @@ export default function Home() {
   const [activeSkill, setActiveSkill] = useState('All');
   useCinematic(rootRef, language);
   const copy = portfolioCopy[language];
-  const introduction = language === 'de' ? 'Hi, ich bin Yasser — Webentwickler aus Essen.' : 'Hi, I’m Yasser — a web developer based in Essen.';
-  const cvHref = language === 'de' ? '/Yasser-Akanni-CV-German.pdf' : '/Yasser-Akanni-CV-English.pdf';
+  const introduction = language === 'de' ? 'Hi, ich bin Yasser — Webentwickler.' : 'Hi, I’m Yasser — a web developer.';
+  const cvHref = language === 'de' ? '/Yasser-Akanni-Lebenslauf-Deutsch.pdf' : '/Yasser-Akanni-CV-English.pdf';
+  useEffect(() => {
+    const header = rootRef.current?.querySelector<HTMLElement>('.site-header');
+    if (!header) return;
+    const html = document.documentElement;
+    const previous = html.style.getPropertyValue('--section-scroll-offset');
+    const measure = () => {
+      const inset = Math.max(0, parseFloat(getComputedStyle(header).top) || 0);
+      html.style.setProperty('--section-scroll-offset', `${header.getBoundingClientRect().height + inset + 12}px`);
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(header);
+    window.addEventListener('resize', measure);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('resize', measure);
+      if (previous) html.style.setProperty('--section-scroll-offset', previous);
+      else html.style.removeProperty('--section-scroll-offset');
+    };
+  }, []);
+
   const changeLanguage = (nextLanguage: Language) => {
     const url = new URL(window.location.href);
     url.searchParams.set('lang', nextLanguage);
@@ -89,7 +109,8 @@ export default function Home() {
     const updateActiveSection = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const activationLine = window.innerHeight * 0.3;
+        const header = rootRef.current?.querySelector<HTMLElement>('.site-header');
+        const activationLine = (header?.getBoundingClientRect().bottom ?? 80) + 24;
         let current = sectionIds[0];
         for (const id of sectionIds) {
           const section = document.getElementById(id);
@@ -124,7 +145,6 @@ export default function Home() {
         <nav className="scrapbook-nav" aria-label={copy.navLabel}>{sectionIds.map((id, index) => <a href={`#${id}`} aria-current={activeSection === id ? 'location' : undefined} key={id}>{copy.nav[index]}</a>)}</nav>
         <FullscreenMenu language={language} activeSection={activeSection} onLanguageChange={changeLanguage} />
         <div className="header-tools">
-          <PortfolioModesButton language={language} />
           <ThemeToggle language={language} />
           <fieldset className="language-switcher">
             <legend className="sr-only">{language === 'de' ? 'Sprache wählen' : 'Choose language'}</legend>
@@ -150,9 +170,14 @@ export default function Home() {
             <a className={`primary-action ${buttonVariants({ size: 'lg' })}`} href="#projects">{language === 'de' ? 'Projekte entdecken' : 'Explore my work'} <span aria-hidden="true">↗</span></a>
             <a className="hero-github" href={githubUrl} target="_blank" rel="noreferrer"><Code2 /> GitHub </a>
             <a className={buttonVariants({ variant: 'outline', size: 'lg' })} href={cvHref} download><Download /> {copy.downloadCv}</a>
-            <a className="hero-credential" href="/credentials/junior-web-developer-ihk-web.pdf" target="_blank" rel="noreferrer"><ShieldCheck size={14} /> Junior Web Developer IHK</a>
+            <div className="hero-credentials" aria-label={language === 'de' ? 'IHK-Zertifikate' : 'IHK certificates'}>
+              {[
+                ['Junior Web Developer (IHK)', '/credentials/junior-web-developer-ihk-web.pdf'],
+                ['Web Development Specialist (IHK)', '/credentials/web-development-specialist-ihk-web.pdf'],
+                ['Digital Product Designer (IHK)', '/credentials/digital-product-designer-ihk-web.pdf'],
+              ].map(([title, href]) => <a className="hero-credential" href={href} target="_blank" rel="noreferrer" key={href}><ShieldCheck size={14} /> {title}</a>)}
+            </div>
           </div>
-          <div className="hero-modes-invite"><PortfolioModesButton language={language} placement="hero" /><span className="hand-note">{language === 'de' ? 'Anderes Fenster. Gleiche Person. ↖' : 'Different window. Same human. ↖'}</span></div>
           <div className="hero-availability">
             <p className="section-kicker">{copy.lookingFor}</p>
             <p>{copy.roles}</p>
@@ -253,7 +278,6 @@ export default function Home() {
           <address>
             <a href={`mailto:${contactEmail}`}><Mail /> {contactEmail}</a>
             <a href="tel:+4917612854755"><Phone /> {contactPhone}</a>
-            <span><MapPin /> Essen · NRW</span>
           </address>
           <div className="contact-links">
             <a href={linkedInUrl} target="_blank" rel="noreferrer"><BriefcaseBusiness /> LinkedIn </a>

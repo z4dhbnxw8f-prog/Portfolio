@@ -59,8 +59,8 @@ export const portfolioCopy = {
     applicationTitle: 'Frontend-Positionen in NRW.',
     applicationLabels: ['Standort', 'Wunschregionen', 'Zielrollen', 'Sprachen'],
     applicationValues: [
-      'Essen · NRW',
-      'Essen · Duisburg · Düsseldorf · Dortmund · NRW',
+      'NRW, Deutschland',
+      'Duisburg · Düsseldorf · Dortmund · NRW',
       'Junior Frontend-Entwickler · React-Entwickler · Next.js-Entwickler · Webentwickler',
       'Englisch · Französisch · Deutsch',
     ],
@@ -127,8 +127,8 @@ export const portfolioCopy = {
     applicationTitle: 'Frontend opportunities across NRW.',
     applicationLabels: ['Location', 'Preferred locations', 'Target roles', 'Languages'],
     applicationValues: [
-      'Essen · NRW',
-      'Essen · Duisburg · Düsseldorf · Dortmund · NRW',
+      'NRW, Germany',
+      'Duisburg · Düsseldorf · Dortmund · NRW',
       'Junior Frontend Developer · React Developer · Next.js Developer · Web Developer',
       'English · French · German',
     ],
@@ -177,7 +177,7 @@ export const projectCopy: Record<string, Record<Language, {
       outcomes: ['Historische Finanzdaten geschützt', 'Mehrwährungs-Logik', 'Sichere Nutzerbereiche'],
       features: ['Sichere sitzungsbasierte Authentifizierung, Passwort-Hashing mit bcrypt, geschützte Routen und nutzereigene Daten', 'Konten sowie Einnahmen- und Ausgabentransaktionen', 'PostgreSQL Decimal und Korrekturtransaktionen schützen die Finanzhistorie', 'Historische Wechselkurse bleiben erhalten', 'Responsives Design, live auf Vercel', 'Android-Version mit Capacitor', 'Budgets und mehrere Währungen', 'Wechselkurse und Dashboard-Zusammenfassungen', 'Buchungsjournal, Kontoauszüge und Funktionen zum Zurücksetzen von Daten'],
       architecture: 'Nutzer → Next.js / React → Server Actions und API Routes → Prisma → PostgreSQL',
-      imageAlt: 'Anmeldeseite der persönlichen Finanzanwendung Penee',
+      imageAlt: 'Penee-Übersichtsseite auf einem Laptop',
     },
     en: {
       label: '01 · Final Course Project · Full-Stack Expense Tracker',
@@ -188,31 +188,7 @@ export const projectCopy: Record<string, Record<Language, {
       outcomes: ['Protected financial history', 'Multi-currency logic', 'Secure user areas'],
       features: ['Secure session-based authentication, bcrypt password hashing, protected routes and user-owned data', 'Accounts plus income and expense transactions', 'PostgreSQL Decimal fields and correction transactions preserve financial history', 'Historical exchange-rate preservation', 'Responsive design, live on Vercel', 'Android version built with Capacitor', 'Budgets and multi-currency support', 'Exchange rates and dashboard summaries', 'Ledger, statements, and data-reset functionality'],
       architecture: 'User → Next.js / React → Server Actions and API Routes → Prisma → PostgreSQL',
-      imageAlt: 'Penee personal finance application secure login screen',
-    },
-  },
-  itemvault: {
-    de: {
-      label: '02 · Echtzeit-Anwendung',
-      summary: 'Responsive Inventar-App mit Firebase: Echtzeit-Updates sowie getrennte, geschützte Inventare pro angemeldetem Nutzer.',
-      problem: 'Persönliche Gegenstände sind schwer zu verwalten, wenn Einträge nicht schnell auffindbar sind oder private Daten nicht eindeutig einem Nutzer zugeordnet werden.',
-      contribution: 'Entwicklung des React-Interfaces, der Authentifizierung, der Echtzeit-Datenanbindung, geschützter Routen und responsiver Ansichten.',
-      decision: 'Firestore Listener halten Inventardaten aktuell. Authentifizierung, geschützte Routen und Firestore Security Rules trennen die privaten Inventare der Nutzer.',
-      outcomes: ['Echtzeit-Synchronisierung', 'Private Nutzerdaten', 'Schnellere Auffindbarkeit'],
-      features: ['Registrierung und Anmeldung', 'Private Nutzerinventare', 'Anlegen von Gegenständen', 'Kategorien, Orte und Status', 'Suche und Filter', 'Dashboard und responsive Layouts'],
-      architecture: 'Nutzer → React / Vite → Firebase Authentication → Firestore',
-      imageAlt: 'Responsive Startseite der persönlichen Inventaranwendung ItemVault',
-    },
-    en: {
-      label: '02 · Real-Time Application',
-      summary: 'A responsive Firebase inventory app with real-time updates and separate protected inventories for each signed-in user.',
-      problem: 'Personal inventories become difficult to use when items cannot be found quickly or private records are not clearly separated by user.',
-      contribution: 'I built the React interface, authentication flow, real-time data integration, protected routes, and responsive inventory experience.',
-      decision: 'Firestore listeners keep inventory data current. Authentication, protected routes, and Firestore Security Rules separate each user’s private inventory.',
-      outcomes: ['Real-time synchronization', 'Private user data', 'Faster item discovery'],
-      features: ['Registration and login', 'Private user inventories', 'Item creation', 'Categories, locations, and item status', 'Search and filtering', 'Dashboard and responsive layouts'],
-      architecture: 'User → React / Vite → Firebase Authentication → Firestore',
-      imageAlt: 'ItemVault responsive personal inventory landing page',
+      imageAlt: 'Penee overview dashboard shown on a laptop',
     },
   },
   'cosmic-styles': {
@@ -567,7 +543,7 @@ export const qualifications: Array<{ title: string; titleDe?: string; titleEn?: 
 {"title": "Einführung in die Software- und Webentwicklung", "titleEn": "Introduction to Software and Web Development", "module": 2, "institution": "Syntax Institut", "date": "02.04.2026", "subject": {"en": "600 teaching units · HTTP, DNS and client-server architecture; Hosting and server configuration; Semantic HTML; CSS, Flexbox and Grid; CSS animations; Mobile-first responsive design; Media queries and breakpoints; JavaScript and DOM manipulation; Events and ES6+; Async/Await and Fetch API; Git and GitHub; Branching, merging and pull requests", "de": "600 Unterrichtseinheiten · HTTP, DNS und Client-Server-Architektur; Hosting und Serverkonfiguration; semantisches HTML; CSS, Flexbox und Grid; CSS-Animationen; Mobile-First-Design; Media Queries und Breakpoints; JavaScript und DOM-Manipulation; Events und ES6+; Async/Await und Fetch API; Git und GitHub; Branching, Merging und Pull Requests"}, "href": "/credentials/software-webentwicklung-web.pdf"},
 {"title": "Vertiefung: Frontend-Entwicklung", "titleEn": "Advanced Frontend Development", "module": 3, "institution": "Syntax Institut", "date": "26.06.2026", "subject": {"en": "500 teaching units · React and Vue; Components, props and state; State management; Client-side routing and dynamic routes; Tailwind CSS; CSS-in-JS and Styled Components; Unit testing with Jest; End-to-end testing with Cypress; Browser debugging; Lazy loading and code splitting; Asset and performance optimisation; Lighthouse analysis", "de": "500 Unterrichtseinheiten · React und Vue; Komponenten, Props und State; State-Management; clientseitiges Routing und dynamische Routen; Tailwind CSS; CSS-in-JS und Styled Components; Unit-Tests mit Jest; End-to-End-Tests mit Cypress; Browser-Debugging; Lazy Loading und Code Splitting; Asset- und Performance-Optimierung; Lighthouse-Analyse"}, "href": "/credentials/frontend-entwicklung-web.pdf"},
 {"title": "Spezialisierung & Arbeitsmarktvorbereitung", "titleEn": "Specialization & Career Preparation", "module": 4, "institution": "Syntax Institut", "date": "11.09.2026", "subject": {"en": "500 teaching units · Vue.js and Angular compared with React; REST APIs and GraphQL; Axios; Node.js and Express; Middleware; JSON Web Tokens; CORS, CSRF and XSS protection; Contentful and Strapi; Server-side rendering; Serverless architecture; Firebase; CI/CD with GitHub Actions; GitHub portfolio preparation; Technical interviews and job applications", "de": "500 Unterrichtseinheiten · Vue.js und Angular im Vergleich zu React; REST APIs und GraphQL; Axios; Node.js und Express; Middleware; JSON Web Tokens; Schutz vor CORS-, CSRF- und XSS-Problemen; Contentful und Strapi; serverseitiges Rendering; Serverless-Architektur; Firebase; CI/CD mit GitHub Actions; GitHub-Portfolio; technische Interviews und Bewerbungen"}, "href": "/credentials/spezialisierung-arbeitsmarktvorbereitung-web.pdf"},
-  { title: 'Digital Product Designer IHK', institution: 'IHK Akademie München und Oberbayern gGmbH', date: '15.01.2026', subject: { de: '250 Unterrichtsstunden · UI/UX-Grundlagen, Wireframing, Prototyping, User Research und Scrum', en: '250 hours · UI/UX fundamentals, wireframing, prototyping, user research, and Scrum' }, href: '/credentials/digital-product-designer-ihk-web.pdf' },
-{"title": "JUNIOR WEB DEVELOPER IHK", "institution": "IHK Akademie München und Oberbayern gGmbH", "date": "17.09.2026", "subject": {"en": "Successfully completed · Internet, networks, servers and protocols; HTML and CSS; responsive design; JavaScript; and advanced programming concepts.", "de": "Erfolgreich abgeschlossen · Grundlagen des Internets, Netzwerke, Server und Protokolle; HTML und CSS; Responsive Design; JavaScript; und fortgeschrittene Programmierkonzepte."}, "href": "/credentials/junior-web-developer-ihk-web.pdf"},
-{"title": "Web Development Specialist IHK", "institution": "IHK Akademie München und Oberbayern gGmbH", "date": "15.09.2026", "status": "final", "subject": {"en": "Successfully completed · React.js, interactive frontend frameworks, state management, routing, modern CSS frameworks, performance optimisation, and testing.", "de": "Erfolgreich abgeschlossen · React.js, interaktive Frontend-Frameworks, State-Management, Routing, moderne CSS-Frameworks, Performance-Optimierung und Testing."}, "href": "/credentials/web-development-specialist-ihk-web.pdf"}
+  { title: 'Digital Product Designer (IHK)', institution: 'IHK Akademie München und Oberbayern gGmbH', date: '15.01.2026', subject: { de: '250 Unterrichtsstunden · UI/UX-Grundlagen, Wireframing, Prototyping, User Research und Scrum', en: '250 hours · UI/UX fundamentals, wireframing, prototyping, user research, and Scrum' }, href: '/credentials/digital-product-designer-ihk-web.pdf' },
+{"title": "JUNIOR WEB DEVELOPER (IHK)", "institution": "IHK Akademie München und Oberbayern gGmbH", "date": "17.09.2026", "subject": {"en": "Successfully completed · Internet, networks, servers and protocols; HTML and CSS; responsive design; JavaScript; and advanced programming concepts.", "de": "Erfolgreich abgeschlossen · Grundlagen des Internets, Netzwerke, Server und Protokolle; HTML und CSS; Responsive Design; JavaScript; und fortgeschrittene Programmierkonzepte."}, "href": "/credentials/junior-web-developer-ihk-web.pdf"},
+{"title": "Web Development Specialist (IHK)", "institution": "IHK Akademie München und Oberbayern gGmbH", "date": "15.09.2026", "status": "final", "subject": {"en": "Successfully completed · React.js, interactive frontend frameworks, state management, routing, modern CSS frameworks, performance optimisation, and testing.", "de": "Erfolgreich abgeschlossen · React.js, interaktive Frontend-Frameworks, State-Management, Routing, moderne CSS-Frameworks, Performance-Optimierung und Testing."}, "href": "/credentials/web-development-specialist-ihk-web.pdf"}
 ];

@@ -134,8 +134,6 @@ body:has(.cinematic){background:#111210;color:#f0eee6}body:has(.cinematic)>foote
 @media (max-width: 700px) { .site-header .cinematic-menu .fullscreen-navigation .menu-section-link { padding-block: 7px; } }
 
 /* Shared image layers persist above the real route while GSAP FLIP runs. */
-.shared-project-layer { position: fixed; z-index: 400; overflow: hidden; pointer-events: none; box-sizing: border-box; margin: 0; border: 1px solid #465637; }
-.shared-project-image { display: block; width: 100%; height: 100%; object-fit: contain; transform: none !important; opacity: 1 !important; filter: none; }
 .showcase-cover-link { position: absolute; inset: 0; z-index: 1; display: block; }
 .showcase-image-tools { z-index: 2; pointer-events: none; }
 .showcase-image-tools > *, .showcase-image-tools .showcase-screen-picker { pointer-events: auto; }
@@ -156,7 +154,7 @@ body:has(.cinematic){background:#111210;color:#f0eee6}body:has(.cinematic)>foote
 .case-study[data-case-slug] .case-spec :is(strong, span) { padding-block: 12px; }
 @media (max-width: 800px) { .case-study[data-case-slug] .case-hero { grid-template-columns: minmax(0, 1fr); padding-block: 30px; min-height: auto; gap: 30px; }.case-featured-image { grid-row: 1; height: 45svh; min-height: 230px; padding: 12px; }.case-study[data-case-slug] .case-hero h1 { font-size: clamp(38px, 10vw, 60px); }.case-study[data-case-slug] .case-intro { font-size: 14px; } }
 @media (max-width: 700px) { .case-header-tools { gap: 10px; }.case-header-tools .header-cv { display: none; }.project-return { font-size: 10px; }.showcase-image-tools > a { padding: 8px 12px; font-size: 10px; } }
-@media (prefers-reduced-motion: reduce) { .shared-project-layer { display: none; } }
+@media (prefers-reduced-motion: reduce) { }
 
 /* Recruiter scan and final interaction polish. */
 .cinematic .speech-bubble { min-height: 0; max-width: 270px; padding: 6px 9px; font: 400 12px/1.5 var(--font-geist-sans), Arial, sans-serif; color: #e0e5d7; letter-spacing: 0; text-shadow: none; border-color: #626c4b66; }
