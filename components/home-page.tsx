@@ -160,7 +160,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-copy">
           <p className="hero-edition">PORTFOLIO / 2026 <span>DESIGN × DEVELOPMENT</span></p>
-          <p className="hero-name" aria-label="Yasser Akanni"><span className="name-mask"><span className="hero-name-word">YASSER</span></span><span className="name-mask"><span className="hero-name-word">AKANNI<span className="name-period">.</span></span></span></p>
+          <p className="hero-name" aria-label="Yasser Akanni"><span className="name-mask"><span className="hero-name-word">Yasser</span></span><span className="name-mask"><span className="hero-name-word">Akanni<span className="name-period">.</span></span></span></p>
           <div className="eyebrow"><MapPin size={14} /> {copy.location}</div>
           <p className="role-line"><span className="role-mask"><span className="role-text">{copy.role}</span></span></p>
           <p className="stack-line">{copy.stack}</p>
