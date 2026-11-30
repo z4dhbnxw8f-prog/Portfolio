@@ -1,9 +1,8 @@
 'use client';
 
-import Link from 'next/link';
 import type { ComponentProps } from 'react';
 
-/** Project links use ordinary framework navigation. */
-export function ProjectRouteLink({ slug, ...props }: ComponentProps<typeof Link> & { slug: string }) {
-  return <Link {...props} data-project-route={slug} />;
+/** Load case studies directly so navigation does not depend on the client router. */
+export function ProjectRouteLink({ slug, ...props }: ComponentProps<'a'> & { slug: string }) {
+  return <a {...props} data-project-route={slug} />;
 }
