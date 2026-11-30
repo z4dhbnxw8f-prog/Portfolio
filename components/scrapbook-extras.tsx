@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { Moon, Sun } from 'lucide-react';
+import { projects } from '@/lib/projects';
 import type { Language } from '@/lib/portfolio-content';
 
 export function ThemeToggle({ language }: { language: Language }) {
@@ -27,7 +28,7 @@ export function HeroStickers({ language }: { language: Language }) {
 export function RandomStuff({ language }: { language: Language }) {
   const [mood, setMood] = useState(1);
   const moods = ['✦', '☺', '☻', '★'];
-  return <section className="section random-section"><p className="section-kicker">{language === 'de' ? 'kleine extras' : 'random stuff'}</p><div className="random-widgets"><div className="random-widget"><span>{language === 'de' ? 'im portfolio' : 'in this little corner'}</span><strong>05</strong><p>{language === 'de' ? 'Projekte. Viel gelernt.' : 'projects. lots of learning.'}</p></div><button className="random-widget mood-widget" type="button" onClick={() => setMood((current) => { const next = current % moods.length + 1; document.documentElement.dataset.scrapbookMood = String(next); return next; })} aria-label={language === 'de' ? 'Seitenfarben wechseln' : 'Shuffle the page colors'}><span>{language === 'de' ? 'seitenstimmung — klick mich' : 'page mood — click to change'}</span><strong aria-hidden="true">{moods[mood - 1]}</strong><span aria-live="polite">{mood} / 4</span></button><div className="random-widget"><span>{language === 'de' ? 'standort' : 'home base'}</span><strong>NRW</strong><p>{language === 'de' ? 'Deutschland' : 'Germany'} ↗</p></div></div></section>;
+  return <section className="section random-section"><p className="section-kicker">{language === 'de' ? 'kleine extras' : 'random stuff'}</p><div className="random-widgets"><div className="random-widget"><span>{language === 'de' ? 'im portfolio' : 'in this little corner'}</span><strong>{String(projects.length).padStart(2, '0')}</strong><p>{language === 'de' ? 'Projekte. Viel gelernt.' : 'projects. lots of learning.'}</p></div><button className="random-widget mood-widget" type="button" onClick={() => setMood((current) => { const next = current % moods.length + 1; document.documentElement.dataset.scrapbookMood = String(next); return next; })} aria-label={language === 'de' ? 'Seitenfarben wechseln' : 'Shuffle the page colors'}><span>{language === 'de' ? 'seitenstimmung — klick mich' : 'page mood — click to change'}</span><strong aria-hidden="true">{moods[mood - 1]}</strong><span aria-live="polite">{mood} / 4</span></button><div className="random-widget"><span>{language === 'de' ? 'standort' : 'home base'}</span><strong>NRW</strong><p>{language === 'de' ? 'Deutschland' : 'Germany'} ↗</p></div></div></section>;
 }
 
 export function PlayfulCursor() {

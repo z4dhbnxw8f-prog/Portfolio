@@ -20,14 +20,14 @@ export const portfolioCopy = {
     cvGerman: 'Lebenslauf (Deutsch)',
     cvGermanShort: 'Lebenslauf (Deutsch)',
     lookingFor: 'Verfügbar für Positionen als',
-    roles: 'Frontend-Entwickler · React-Entwickler · Next.js-Entwickler · Webentwickler',
+    roles: 'Junior Frontend-Entwickler · React-Entwickler · Junior Full-Stack-Entwickler',
     preferred: 'Ab sofort verfügbar.',
     processTitle: 'So arbeite ich',
     primaryFocus: 'Primärer Fokus',
     frontendDevelopment: 'Frontend-Entwicklung',
     projectsKicker: 'Ausgewählte Projekte',
     projectsTitle: ['Frontend im Fokus.', 'Full-Stack mitgedacht.'],
-    projectsIntro: 'Fünf Projekte: Finanzdaten, Echtzeit-Inventare, Terminanfragen, Verkaufsverwaltung und Yoruba-Unterricht.',
+    projectsIntro: 'Vier Projekte: persönliche Finanzen, Terminanfragen, Verkaufsverwaltung und Yoruba-Lernen.',
     liveDemo: "Live-Demo",
     sourceCode: 'GitHub',
     caseStudy: "Fallstudie",
@@ -61,8 +61,8 @@ export const portfolioCopy = {
     applicationValues: [
       'NRW, Deutschland',
       'Duisburg · Düsseldorf · Dortmund · NRW',
-      'Junior Frontend-Entwickler · React-Entwickler · Next.js-Entwickler · Webentwickler',
-      'Englisch · Französisch · Deutsch',
+      'Junior Frontend-Entwickler · React-Entwickler · Junior Full-Stack-Entwickler',
+      'Englisch und Französisch fließend · Deutsch A2, auf dem Weg zu B1',
     ],
     contactKicker: 'Kontakt',
     contactTitle: 'Lassen Sie uns etwas Nützliches entwickeln.',
@@ -88,14 +88,14 @@ export const portfolioCopy = {
     cvGerman: 'CV German',
     cvGermanShort: 'CV (German)',
     lookingFor: 'Available for roles as',
-    roles: 'Frontend Developer · React Developer · Next.js Developer · Web Developer',
+    roles: 'Junior Frontend Developer · React Developer · Junior Full-Stack Developer',
     preferred: 'Available immediately.',
     processTitle: 'How I build',
     primaryFocus: 'Primary focus',
     frontendDevelopment: 'Frontend development',
     projectsKicker: 'Selected work',
     projectsTitle: ['Frontend craft.', 'Full-stack thinking.'],
-    projectsIntro: 'Five projects: financial records, real-time inventories, appointment requests, sales management, and Yoruba learning.',
+    projectsIntro: 'Four projects: personal finance, appointment requests, sales management, and Yoruba learning.',
     liveDemo: "Live Demo",
     sourceCode: 'GitHub',
     caseStudy: "Case Study",
@@ -129,8 +129,8 @@ export const portfolioCopy = {
     applicationValues: [
       'NRW, Germany',
       'Duisburg · Düsseldorf · Dortmund · NRW',
-      'Junior Frontend Developer · React Developer · Next.js Developer · Web Developer',
-      'English · French · German',
+      'Junior Frontend Developer · React Developer · Junior Full-Stack Developer',
+      'English and French fluent · German A2, working towards B1',
     ],
     contactKicker: 'Contact',
     contactTitle: 'Let’s build something useful.',
@@ -193,7 +193,7 @@ export const projectCopy: Record<string, Record<Language, {
   },
   'cosmic-styles': {
     de: {
-      label: '03 · Freelance-Kundenprojekt',
+      label: '02 · Freelance-Kundenprojekt',
       summary: 'Als Freelance-Kundenprojekt für Cosmic Styles LLC entwickelte responsive Barbershop-Website, die Leistungen, Preise und Öffnungszeiten in eine dreistufige Terminanfrage mit WhatsApp-Übergabe überführt.',
       problem: 'Ein lokaler Barbershop muss Leistungen, Preise, Standort und Verfügbarkeit klar zeigen und einen einfachen Weg zur Terminanfrage anbieten.',
       contribution: 'Als Freelance-Projekt für Cosmic Styles LLC: Konzeption und Entwicklung des responsiven Interfaces und der mehrstufigen Buchungsanfrage sowie Anbindung an WhatsApp und vorausgefüllte E-Mail-Anfragen.',
@@ -204,7 +204,7 @@ export const projectCopy: Record<string, Record<Language, {
       imageAlt: 'Aktuelle responsive Website von Cosmic Styles LLC mit Leistungen und Terminanfragen',
     },
     en: {
-      label: '03 · Freelance Client Project',
+      label: '02 · Freelance Client Project',
       summary: 'A responsive barbershop website designed and built as a freelance project for Cosmic Styles LLC, turning services, prices, and opening hours into a three-step appointment request with WhatsApp handoff.',
       problem: 'A local barbershop needs to communicate its services, pricing, location, and availability while giving customers a clear path to request an appointment.',
       contribution: 'For this freelance client project with Cosmic Styles LLC, I designed and built the responsive interface and multi-step appointment request, connecting it to WhatsApp and prefilled email requests.',
@@ -219,7 +219,7 @@ export const projectCopy: Record<string, Record<Language, {
 
 projectCopy.salesbook = {
   en: {
-    label: '04 · Business Application',
+    label: '03 · Business Application',
     summary: 'A sales and stock workspace with owner and worker access, payments, employee commissions, and cash handovers in a configurable currency.',
     problem: 'Shop owners need to reconcile sales, remaining stock, and employee-held money while restricting access to owner controls.',
     contribution: 'I developed the responsive workspace, database models, authentication, and server-side sales and stock workflows.',
@@ -230,7 +230,7 @@ projectCopy.salesbook = {
     imageAlt: 'Salesbook dashboard with sales totals, stock and a sales trend chart',
   },
   de: {
-    label: '04 · Geschäftsanwendung',
+    label: '03 · Geschäftsanwendung',
     summary: 'Verkaufs- und Lagerverwaltung mit getrennten Inhaber- und Mitarbeiterzugängen, Zahlungen, Provisionen und Bargeldübergaben in einer wählbaren Währung.',
     problem: 'Inhaber müssen Verkäufe, Restbestände und von Mitarbeitern verwaltetes Geld abgleichen und gleichzeitig Verwaltungsfunktionen schützen.',
     contribution: 'Entwicklung des responsiven Arbeitsbereichs, der Datenmodelle, der Authentifizierung und der serverseitigen Verkaufs- und Lagerabläufe.',
@@ -244,25 +244,25 @@ projectCopy.salesbook = {
 
 projectCopy['learn-yoruba'] = {
   en: {
-    label: '05 · Language & Culture Website',
-    summary: 'A welcoming website introducing Ykay, Yoruba lessons, and cultural stories, with direct email and WhatsApp enquiries.',
+    label: '04 · Language Learning Platform',
+    summary: 'A Yoruba learning platform with five learning levels, vocabulary flashcards, quizzes, cultural stories and personal Zoom lesson requests.',
     problem: 'Prospective learners need to understand the tutor, lesson options, and cultural context before making an enquiry.',
-    contribution: 'I built the responsive pages, navigation, culture content presentation, and direct contact flows.',
+    contribution: 'I built the responsive learning pages, five-level curriculum, vocabulary cards, beginner quizzes, cultural content and personal lesson request flow.',
     decision: 'Shared navigation and consistent page layouts connect tutor, lesson, and culture content. Direct email and WhatsApp actions make contacting Ykay straightforward.',
-    outcomes: ['Tutor and lesson discovery', 'Yoruba cultural stories', 'Direct contact'],
-    features: ['Tutor introduction', 'Lesson information and learning options', 'Yoruba culture and stories', 'Responsive navigation', 'Direct email and WhatsApp enquiries', 'Motion and reduced-motion support'],
-    architecture: 'Visitor → Next.js / React / TypeScript → Lesson and culture pages → Email or WhatsApp enquiry',
+    outcomes: ['Five learning levels', 'Interactive vocabulary practice', 'Zoom lesson requests'],
+    features: ['Five learning levels with topic modules', 'Vocabulary flashcards with reveal and saved words', 'Interactive beginner lessons and quizzes', 'Yoruba culture and stories', 'Personal Zoom lesson requests via email and WhatsApp', 'Motion and reduced-motion support'],
+    architecture: 'Learner → Next.js / React / TypeScript → Curriculum, vocabulary and quiz components → Browser-saved words and email or WhatsApp lesson requests',
     imageAlt: 'Learn Yoruba with Ykay homepage introducing lessons and culture',
   },
   de: {
-    label: '05 · Sprach- und Kulturwebsite',
-    summary: 'Eine einladende Website mit Ykays Vorstellung, Yoruba-Unterricht und Kulturgeschichten sowie direkten Anfragen per E-Mail und WhatsApp.',
+    label: '04 · Sprachlernplattform',
+    summary: 'Eine Yoruba-Lernplattform mit fünf Lernstufen, Vokabelkarten, Quizfragen, Kulturgeschichten und Anfragen für persönlichen Zoom-Unterricht.',
     problem: 'Interessierte benötigen Informationen zur Lehrerin, zu Lernangeboten und zum kulturellen Hintergrund, bevor sie Unterricht anfragen.',
-    contribution: 'Entwicklung der responsiven Seiten, der Navigation, der Darstellung kultureller Inhalte und der direkten Kontaktwege.',
+    contribution: 'Entwicklung der responsiven Lernseiten, des fünfstufigen Lehrplans, der Vokabelkarten, Anfängerquizfragen, kulturellen Inhalte und Unterrichtsanfragen.',
     decision: 'Gemeinsame Navigation und einheitliche Seitenlayouts verbinden Lehrerin, Unterricht und Kultur. Direkte E-Mail- und WhatsApp-Aktionen erleichtern die Kontaktaufnahme.',
-    outcomes: ['Lehrerin und Unterricht entdecken', 'Yoruba-Kulturgeschichten', 'Direkter Kontakt'],
-    features: ['Vorstellung der Lehrerin', 'Unterrichtsinformationen und Lernangebote', 'Yoruba-Kultur und Geschichten', 'Responsive Navigation', 'Direkte E-Mail- und WhatsApp-Anfragen', 'Animationen mit reduzierter Bewegung'],
-    architecture: 'Besucher → Next.js / React / TypeScript → Unterrichts- und Kulturseiten → Anfrage per E-Mail oder WhatsApp',
+    outcomes: ['Fünf Lernstufen', 'Interaktives Vokabellernen', 'Zoom-Unterrichtsanfragen'],
+    features: ['Fünf Lernstufen mit Themenmodulen', 'Vokabelkarten mit Auflösung und gespeicherten Wörtern', 'Interaktive Anfängerlektionen und Quizfragen', 'Yoruba-Kultur und Geschichten', 'Anfragen für persönlichen Zoom-Unterricht per E-Mail und WhatsApp', 'Animationen mit reduzierter Bewegung'],
+    architecture: 'Lernende → Next.js / React / TypeScript → Lehrplan, Vokabelkarten und Quizkomponenten → Lokal gespeicherte Wörter und Unterrichtsanfragen per E-Mail oder WhatsApp',
     imageAlt: 'Startseite von Learn Yoruba with Ykay mit Unterricht und Kultur',
   },
 };
@@ -520,6 +520,12 @@ export const strengths: Record<Language, string[]> = {
 
 export const experience: Array<{ date: Bilingual; kind: Bilingual; title: string | Bilingual; org?: string; body: Bilingual; modules?: Array<[string, Bilingual]> }> = [
   {
+    date: { de: 'September 2026 – heute', en: 'September 2026 – present' },
+    kind: { de: 'Freiberuflich', en: 'Freelance' },
+    title: { de: 'Webentwickler und Berater für digitale Lösungen', en: 'Web Developer & Digital Solutions Consultant' },
+    body: { de: 'Kundengewinnung durch direkte Ansprache und individuelle Angebote. Strukturierte Fragebögen erfassen Anforderungen an Design, Funktionen und Abläufe. Entwürfe in Figma, Entwicklung mit React, Next.js, TypeScript und Tailwind CSS sowie Veröffentlichung auf Vercel.', en: 'Find clients through independent outreach and tailored pitches. Gather design, feature and workflow requirements through structured questionnaires. Design in Figma, build with React, Next.js, TypeScript and Tailwind CSS, and deploy to Vercel.' },
+  },
+  {
     date: { de: 'September 2025 – September 2026', en: 'September 2025 – September 2026' },
     kind: { de: 'Erfolgreich abgeschlossen · 2.300 Unterrichtseinheiten · 46 Wochen', en: 'Successfully completed · 2,300 teaching units · 46 weeks' },
     title: { de: 'Qualifizierung zur IT-Fachkraft – Webentwicklung', en: 'Completed IT Specialist Qualification – Web Development' },
@@ -534,7 +540,8 @@ export const experience: Array<{ date: Bilingual; kind: Bilingual; title: string
   },
   { date: { de: '2023 – 2025', en: '2023 – 2025' }, kind: { de: 'Mitarbeiter Logistik', en: 'Logistics Operations Associate' }, title: 'Preymesser', body: { de: 'Unterstützung von Lager- und Transportabläufen durch Be- und Entladung sowie Materialhandhabung. Zusammenarbeit mit operativen Teams für sichere und verlässliche Arbeitsabläufe.', en: 'Supported warehouse and transport operations through loading, offloading, and material handling, working with operational teams to maintain safe and reliable workflows.' } },
   { date: { de: '2022 – 2023', en: '2022 – 2023' }, kind: { de: 'Mitarbeiter Industrielogistik', en: 'Industrial Logistics Operator' }, title: 'Haeger & Schmidt', body: { de: 'Be- und Entladung von Lkw und Schiffen, krangestützte Materialhandhabung, Schneidarbeiten und Pflege des Arbeitsbereichs in einem sicherheitsorientierten Industrieumfeld.', en: 'Performed truck and vessel loading and offloading, crane-assisted material handling, blade cutting, and work-area maintenance within a safety-focused industrial environment.' } },
-  { date: { de: '2007 – 2021', en: '2007 – 2021' }, kind: { de: 'Einkaufsmanager · Internationale Beschaffung & SAP', en: 'Purchasing Manager · International Procurement & SAP' }, title: 'SIB Enterprises', body: { de: 'Verantwortung für Einkauf und Beschaffung einschließlich internationaler Lieferantensuche und Geschäftskommunikation. Nutzung von SAP für Einkaufsabläufe, Bestellungen, Lieferantendaten und Administration sowie Koordination von Import und Export.', en: 'Managed purchasing and procurement, including international supplier sourcing and business coordination. Used SAP for purchasing workflows, orders, supplier records, and procurement administration while coordinating import and export activities.' } },
+  { date: { de: '2021 – 2022', en: '2021 – 2022' }, kind: { de: 'Persönlicher Übergang', en: 'Personal transition' }, title: { de: 'Umzug nach Deutschland', en: 'Relocation to Germany' }, body: { de: '2022 von Gambia nach Deutschland gezogen und begonnen, Deutsch zu lernen.', en: 'Moved from The Gambia to Germany in 2022 and began learning German.' } },
+  { date: { de: '2011 – 2021', en: '2011 – 2021' }, kind: { de: 'Einkaufsleiter · Internationale Beschaffung', en: 'Purchasing Manager · International Procurement' }, title: 'SIB Enterprises', body: { de: 'Bereits während der Schulzeit im Einkauf eingearbeitet und nach dem Schulabschluss die Einkaufsleitung im Familienunternehmen übernommen. Internationale Beschaffung und Sortimentserweiterung trugen zur Umsatzverdopplung bei. Einkaufswert pro Reise von 10.000 € auf 200.000 € und jährliche Containerimporte von 1 auf 15 gesteigert. Lieferantenverhandlungen, Zahlung nach Weiterverkauf sowie Digitalisierung manueller Abläufe und Einführung von Maschinen.', en: 'Trained in purchasing while in school and became Purchasing Manager after graduation in the family business. Helped double revenue through international sourcing and expansion into new and used car and truck tyres. Helped increase purchasing value per trip from €10K to €200K and annual container imports from 1 to 15. Negotiated pay-after-resale terms, digitised manual operations and introduced machinery.' } },
 ];
 
 export const qualifications: Array<{ title: string; titleDe?: string; titleEn?: string; institution: string; date: string; status?: 'final' | 'pending'; module?: 1 | 2 | 3 | 4; subject: Bilingual; href?: string }> = [
